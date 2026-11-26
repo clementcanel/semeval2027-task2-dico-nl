@@ -1,0 +1,21 @@
+# task data and scorer (cloned by setup_data.sh, GPL-3.0, not redistributed)
+external/
+# derived files containing task data
+work/
+# model weights / caches (no checkpoints are saved, but just in case)
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+checkpoints/
+wandb/
+.cache/
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.zip
+.virtual_documents/

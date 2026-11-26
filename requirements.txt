@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=4.48,<5   
+sentencepiece>=0.2     
+protobuf>=5.29
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+tabulate>=0.9          
