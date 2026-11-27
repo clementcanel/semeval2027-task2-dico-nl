@@ -1,0 +1,13 @@
+gold,length,mean,size
+BWD,same length,0.833,42
+BWD,text1 longer,0.667,6
+BWD,text2 longer,0.887,142
+EQ,same length,0.714,56
+EQ,text1 longer,0.864,59
+EQ,text2 longer,0.847,59
+FWD,same length,0.833,42
+FWD,text1 longer,0.88,142
+FWD,text2 longer,0.667,6
+NEG,same length,0.698,53
+NEG,text1 longer,0.571,21
+NEG,text2 longer,0.469,32

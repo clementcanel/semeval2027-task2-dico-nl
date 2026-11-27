@@ -1,0 +1,19 @@
+{
+  "model": "facebook/opt-125m",
+  "lr": 1e-05,
+  "seed": 1,
+  "epochs": 5,
+  "batch_size": 32,
+  "max_len": 64,
+  "warmup": 0.1,
+  "weight_decay": 0.01,
+  "select": "weighted_f1",
+  "fp16": false,
+  "limit": 0,
+  "name": "opt-125m_lr1e-05_s1",
+  "best_epoch": 4,
+  "train_rows": 2737,
+  "val_rows": 305,
+  "dev_rows": 660,
+  "minutes": 1.4404648184776305
+}

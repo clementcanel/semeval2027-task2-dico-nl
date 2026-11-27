@@ -1,0 +1,22 @@
+{
+  "val_indep": {
+    "weighted_f1": 0.8076805249817005,
+    "soft_cons": 0.864,
+    "hard_cons": 0.816
+  },
+  "val_joint": {
+    "weighted_f1": 0.8173576254382585,
+    "soft_cons": 0.912,
+    "hard_cons": 0.856
+  },
+  "dev_indep": {
+    "weighted_f1": 0.8029682307141894,
+    "soft_cons": 0.8844765342960289,
+    "hard_cons": 0.8194945848375451
+  },
+  "dev_joint": {
+    "weighted_f1": 0.8023379330488023,
+    "soft_cons": 0.9205776173285198,
+    "hard_cons": 0.8375451263537906
+  }
+}

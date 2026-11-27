@@ -1,0 +1,19 @@
+{
+  "model": "facebook/bart-large",
+  "lr": 2e-05,
+  "seed": 1,
+  "epochs": 5,
+  "batch_size": 32,
+  "max_len": 64,
+  "warmup": 0.1,
+  "weight_decay": 0.01,
+  "select": "weighted_f1",
+  "fp16": false,
+  "limit": 0,
+  "name": "bart-large_lr2e-05_s1",
+  "best_epoch": 5,
+  "train_rows": 2737,
+  "val_rows": 305,
+  "dev_rows": 660,
+  "minutes": 4.666155453523
+}
