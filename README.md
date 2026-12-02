@@ -33,7 +33,9 @@ pip install -r requirements.txt
 - Models: DeBERTa-v3-base, BART-large, OPT-125M, fine-tuned as 4-way classifiers.
 - 5 epochs, batch 32, AdamW, best epoch picked on validation F1.
 - Learning-rate grid on seed 1, then seeds 2 and 3 at the best rate.
-- Joint decoding: both directions of a pair get one consistent label pair, chosen from the model's probabilities.
+- Each prediction uses only its own phrase pair, as the task rules require.
+- Analysis only: joint decoding, which gives both directions of a pair one consistent label pair. The task
+  rules do not allow this in a submitted system, so we use it only to measure the consistency gap.
 
 ## Results (dev, mean of 3 seeds)
 
@@ -41,14 +43,15 @@ pip install -r requirements.txt
 |---|---|---|---|
 | Length rule | 0.467 | 1.000 | 0.614 |
 | Feature logistic regression | 0.522 | 0.968 | 0.679 |
-| BART-large, joint | 0.473 | 1.000 | 0.615 |
-| OPT-125M, joint | 0.752 | 0.905 | 0.782 |
+| BART-large | 0.412 | 0.531 | 0.345 |
+| OPT-125M | 0.738 | 0.757 | 0.691 |
 | DeBERTa-v3-base | 0.811 | 0.887 | 0.828 |
-| DeBERTa-v3-base, joint | 0.812 | 0.928 | 0.851 |
 
-Joint decoding raises DeBERTa's HardCons by 0.018 (bootstrap 95% CI 0.004 to 0.036) and leaves F1 unchanged.
-Standard deviations and the learning-rate grid are in `results/tables.md`; confusion matrices and error lists
-are in `results/analysis/`.
+CodaBench dev phase, Track 1 (submission 1080163, DeBERTa-v3-base seed 1): F1 0.811, SoftCons 0.884, HardCons 0.830.
+
+Joint decoding (analysis only) raises HardCons to 0.851 for DeBERTa, 0.782 for OPT and 0.615 for BART;
+DeBERTa's F1 stays at 0.812. Standard deviations, the learning-rate grid and the joint decoding numbers are in
+`results/tables.md`; confusion matrices and error lists are in `results/analysis/`.
 
 ## Notes
 
