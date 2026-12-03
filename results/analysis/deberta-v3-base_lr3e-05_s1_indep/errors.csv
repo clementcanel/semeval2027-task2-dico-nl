@@ -98,7 +98,7 @@ dico_phrasis_0000375__en-en__flipped,to deliver statement,to speak,FORWARD_ENTAI
 dico_phrasis_0003051__en-en__original,in a fenced area,in a gated yard,NEGATIVE_OTHER,EQUIVALENCE,,0,0.981,0.013,other,semantic overlap
 dico_phrasis_0001562__en-en__flipped,from Japan tunnel,in collapsed Japan tunnel,BACKWARD_ENTAILMENT,NEGATIVE_OTHER,False,-1,0.692,0.304,other,preposition
 dico_phrasis_0001794__en-en__flipped,a sheep,at barn animals,BACKWARD_ENTAILMENT,NEGATIVE_OTHER,False,-1,0.912,0.081,gold wrong/ambiguous,
-dico_phrasis_0000432__en-en__original,with a big necklace,with a black top and a necklace,BACKWARD_ENTAILMENT,NEGATIVE_OTHER,False,-3,0.897,0.093,,
+dico_phrasis_0000432__en-en__original,with a big necklace,with a black top and a necklace,BACKWARD_ENTAILMENT,NEGATIVE_OTHER,False,-3,0.897,0.093,gold wrong/ambiguous,
 dico_phrasis_0000711__en-en__flipped,of bribing,to pay off,EQUIVALENCE,NEGATIVE_OTHER,False,-1,0.967,0.019,,
 dico_phrasis_0001926__en-en__flipped,game,a video game,BACKWARD_ENTAILMENT,EQUIVALENCE,True,-2,0.493,0.489,,
 dico_phrasis_0002925__en-en__original,with network-sharing deal,"network-sharing , spectrum deal",NEGATIVE_OTHER,BACKWARD_ENTAILMENT,,-1,0.928,0.07,,
