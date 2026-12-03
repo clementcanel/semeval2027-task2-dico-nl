@@ -70,7 +70,7 @@ dico_phrasis_0002952__en-en__original,Al Qaeda Hostages,for hostages,NEGATIVE_OT
 dico_phrasis_0002436__en-en__original,over child,over daughter,NEGATIVE_OTHER,BACKWARD_ENTAILMENT,,0,0.996,0.003,gold wrong/ambiguous,
 dico_phrasis_0000018__en-en__flipped,of all Rage rallies,march of anger,FORWARD_ENTAILMENT,EQUIVALENCE,False,1,0.989,0.004,determiner/number change,
 dico_phrasis_0000619__en-en__original,Six people,A group of people,BACKWARD_ENTAILMENT,EQUIVALENCE,True,-2,0.877,0.027,gold wrong/ambiguous,
-dico_phrasis_0000497__en-en__flipped,of some runway,from the airport,FORWARD_ENTAILMENT,NEGATIVE_OTHER,False,0,0.973,0.019,wordl knowledge,
+dico_phrasis_0000497__en-en__flipped,of some runway,from the airport,FORWARD_ENTAILMENT,NEGATIVE_OTHER,False,0,0.973,0.019,world knowledge,
 dico_phrasis_0000980__en-en__flipped,Bangladesh building collapse,Bangladesh building disaster,EQUIVALENCE,FORWARD_ENTAILMENT,False,0,0.93,0.035,gold wrong/ambiguous,
 dico_phrasis_0000641__en-en__flipped,In Bhutto Death,over Bhutto murder,EQUIVALENCE,NEGATIVE_OTHER,False,0,0.941,0.028,gold wrong/ambiguous,
 dico_phrasis_0000421__en-en__original,Mubarak release,Mubarak 's release request,BACKWARD_ENTAILMENT,EQUIVALENCE,False,-2,0.613,0.341,gold wrong/ambiguous,
